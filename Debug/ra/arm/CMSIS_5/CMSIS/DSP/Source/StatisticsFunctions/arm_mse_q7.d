@@ -1,0 +1,20 @@
+ra/arm/CMSIS_5/CMSIS/DSP/Source/StatisticsFunctions/arm_mse_q7.o: \
+  ..\ra\arm\CMSIS_5\CMSIS\DSP\Source\StatisticsFunctions\arm_mse_q7.c \
+  D:\Users\chen\Desktop\r11an0756eu0100-vision-ai-design-ra8d1\face_detection\ra\arm\CMSIS_5\CMSIS\DSP\Include\dsp\statistics_functions.h \
+  D:\Users\chen\Desktop\r11an0756eu0100-vision-ai-design-ra8d1\face_detection\ra\arm\CMSIS_5\CMSIS\DSP\Include\arm_math_types.h \
+  D:\Users\chen\Desktop\r11an0756eu0100-vision-ai-design-ra8d1\face_detection\ra\arm\CMSIS_5\CMSIS\Core\Include\cmsis_compiler.h \
+  D:\Users\chen\Desktop\r11an0756eu0100-vision-ai-design-ra8d1\face_detection\ra\arm\CMSIS_5\CMSIS\Core\Include\cmsis_gcc.h \
+  D:\Users\chen\Desktop\r11an0756eu0100-vision-ai-design-ra8d1\face_detection\ra\arm\CMSIS_5\CMSIS\DSP\Include\arm_math_memory.h \
+  D:\Users\chen\Desktop\r11an0756eu0100-vision-ai-design-ra8d1\face_detection\ra\arm\CMSIS_5\CMSIS\DSP\Include\dsp\none.h \
+  D:\Users\chen\Desktop\r11an0756eu0100-vision-ai-design-ra8d1\face_detection\ra\arm\CMSIS_5\CMSIS\DSP\Include\dsp\utils.h \
+  D:\Users\chen\Desktop\r11an0756eu0100-vision-ai-design-ra8d1\face_detection\ra\arm\CMSIS_5\CMSIS\DSP\Include\dsp\basic_math_functions.h \
+  D:\Users\chen\Desktop\r11an0756eu0100-vision-ai-design-ra8d1\face_detection\ra\arm\CMSIS_5\CMSIS\DSP\Include\dsp\fast_math_functions.h
+D:\Users\chen\Desktop\r11an0756eu0100-vision-ai-design-ra8d1\face_detection\ra\arm\CMSIS_5\CMSIS\DSP\Include\dsp\statistics_functions.h:
+D:\Users\chen\Desktop\r11an0756eu0100-vision-ai-design-ra8d1\face_detection\ra\arm\CMSIS_5\CMSIS\DSP\Include\arm_math_types.h:
+D:\Users\chen\Desktop\r11an0756eu0100-vision-ai-design-ra8d1\face_detection\ra\arm\CMSIS_5\CMSIS\Core\Include\cmsis_compiler.h:
+D:\Users\chen\Desktop\r11an0756eu0100-vision-ai-design-ra8d1\face_detection\ra\arm\CMSIS_5\CMSIS\Core\Include\cmsis_gcc.h:
+D:\Users\chen\Desktop\r11an0756eu0100-vision-ai-design-ra8d1\face_detection\ra\arm\CMSIS_5\CMSIS\DSP\Include\arm_math_memory.h:
+D:\Users\chen\Desktop\r11an0756eu0100-vision-ai-design-ra8d1\face_detection\ra\arm\CMSIS_5\CMSIS\DSP\Include\dsp\none.h:
+D:\Users\chen\Desktop\r11an0756eu0100-vision-ai-design-ra8d1\face_detection\ra\arm\CMSIS_5\CMSIS\DSP\Include\dsp\utils.h:
+D:\Users\chen\Desktop\r11an0756eu0100-vision-ai-design-ra8d1\face_detection\ra\arm\CMSIS_5\CMSIS\DSP\Include\dsp\basic_math_functions.h:
+D:\Users\chen\Desktop\r11an0756eu0100-vision-ai-design-ra8d1\face_detection\ra\arm\CMSIS_5\CMSIS\DSP\Include\dsp\fast_math_functions.h:
